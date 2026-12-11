@@ -1,0 +1,17 @@
+# Derlenmiş dosyalar (Binary)
+minishell
+*.out
+*.exe
+
+# Nesne dosyaları
+*.o
+*.obj
+
+# Editör / IDE dosyaları
+.vscode/
+*.swp
+*~
+
+# Valgrind / sistem logları
+*.log
+vgcore.* 
